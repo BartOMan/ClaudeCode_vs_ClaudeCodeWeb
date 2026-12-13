@@ -8,6 +8,7 @@
 - Great engagement and interactivity with Github;
   - Claude easily sets / watches alerts after submitting a PR
   - Immediate claude re-engagement after watch is cleared on Github
+  - Claude agents still engage with PRs and auto-review them
 - You can pull multiple repos, use the console as your own linux space
 - It's not permanent storage, but ...
     - Claude Code has cloned and compiled the large "Palace", an AWS electromagnetic simulator, and run hours of simulations
